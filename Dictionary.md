@@ -52,6 +52,8 @@
   - Point (測定ポイントという意味)
 - cross-cutting concern
   - 横断的な関心事
+- Instrumentation adapters
+  - 計装用アダプタ
 
 
 # OpenTelemetry用語
