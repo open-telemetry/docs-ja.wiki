@@ -50,6 +50,8 @@
   - 次元
 - Point
   - Point (測定ポイントという意味)
+- cross-cutting concern
+  - 横断的な関心事
 
 
 # OpenTelemetry用語
