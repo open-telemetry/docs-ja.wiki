@@ -54,6 +54,8 @@
   - 横断的な関心事
 - Instrumentation adapters
   - 計装用アダプタ
+- Code injecting adapters
+  - コード注入アダプタ
 
 
 # OpenTelemetry用語
