@@ -59,6 +59,8 @@
 英語のままとする
 
 - Attributes
+- Agent
+  - Collectorの動作モードの一つ
 - Baggage
 - CorrelationContext
 - Collector
