@@ -61,6 +61,7 @@
 - Attributes
 - Baggage
 - CorrelationContext
+- Collector
 - Context
   - 文脈という意味のContextはコンテキストとカタカナにする
 - Expoter
