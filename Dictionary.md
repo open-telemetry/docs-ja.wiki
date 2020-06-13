@@ -14,6 +14,8 @@
   - この文書(文章ではない)
 - context propagation
   - Context伝搬
+- Backpressure 
+  - バックプレッシャー
 - Metrics
   - メトリック
 - mutable
