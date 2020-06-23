@@ -66,6 +66,10 @@
   - 計装用アダプタ
 - Code injecting adapters
   - コード注入アダプタ
+- valid
+  - 有効
+- invalid
+  - 無効
 
 
 # OpenTelemetry用語
