@@ -89,3 +89,13 @@
 - Tracer
 - Resources
 - Propagators
+
+
+# kubernetes用語
+
+文中にkubernetesの用語があるが、[Kurernetesの日本語訳の翻訳スタイル](https://kubernetes-docs-ja.kibe.la/shared/entries/5efe4fa7-d2a1-4a1d-8bc3-ce7ccdc064a6)に従い、英語のママとします。
+
+```
+ServiceやDeploymentなどのKubernetesのAPIオブジェクトや技術仕様的な固有名詞は、無理に日本語訳せずそのまま書いてください。
+```
+
