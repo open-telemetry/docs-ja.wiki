@@ -89,6 +89,7 @@
 - Tracer
 - Resources
 - Propagators
+- Measurement
 
 
 # kubernetes用語
