@@ -25,7 +25,7 @@
 - Backpressure 
   - バックプレッシャー
 - Metrics
-  - メトリック
+  - メトリクス
 - mutable
   - 改変可能
 - Option
