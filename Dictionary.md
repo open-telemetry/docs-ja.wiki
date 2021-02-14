@@ -26,6 +26,8 @@
   - バックプレッシャー
 - Metrics
   - メトリクス
+- measurements
+  - 測定値
 - mutable
   - 改変可能
 - Option
